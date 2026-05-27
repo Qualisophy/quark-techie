@@ -164,7 +164,7 @@ export const solutionsData: Solution[] = [
       "E-Commerce Listo para Vender | Lanza tu Tienda en Tiempo Récord | Quark Techie",
     meta_description:
       "Olvídate de complicaciones técnicas. Lanzamos tu e-commerce profesional, automatizado y con pagos Stripe por solo 2.000€. ¡Empieza a vender ya!",
-    icon_name: "Layers",
+    icon_name: "ShoppingCart",
     accent_color: "#FFFFFF",
     category: "Desarrollo & Web",
     // Mantenemos tu galería de imágenes que ya funciona
