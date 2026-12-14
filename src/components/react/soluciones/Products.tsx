@@ -132,9 +132,9 @@ export const Products = () => {
             }
 
             return (
-              <Reveal key={prod.slug} delay={i * 50}>
-                <a href={`/soluciones/${prod.slug}`} className="block">
-                  <Card className="group h-[500px]">
+              <Reveal key={prod.slug} delay={i * 50} className="h-full">
+                <a href={`/soluciones/${prod.slug}`} className="block h-full">
+                  <Card className="group h-full min-h-[500px]">
                     <div
                       className="absolute -top-20 -right-20 w-80 h-80 rounded-full opacity-0 group-hover:opacity-20 transition-opacity duration-700 pointer-events-none z-0"
                       style={{
