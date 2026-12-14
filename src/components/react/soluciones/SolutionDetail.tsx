@@ -30,9 +30,11 @@ export const SolutionDetail: React.FC<SolutionDetailProps> = ({ solution }) => {
           </Reveal>
 
           <Reveal delay={100}>
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[0.03] border border-white/10 text-sm font-medium text-[#E8D33F] mb-6">
-              <TerminalSquare size={16} /> Arquitectura Validada
-            </div>
+            {!solution.hide_architecture_badge && (
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[0.03] border border-white/10 text-sm font-medium text-[#E8D33F] mb-6">
+                <TerminalSquare size={16} /> Arquitectura Validada
+              </div>
+            )}
             <h1 className="text-5xl md:text-7xl font-semibold tracking-tighter text-white mb-6 leading-tight">
               {solution.title}.
             </h1>
