@@ -11,11 +11,13 @@ import {
   Network,
   Sparkles,
   Users,
+  Megaphone,
+  PanelsTopLeft,
+  CalendarClock,
   Search,
 } from "lucide-react";
 import { Reveal } from "../shared/Reveal";
 import { Card } from "../shared/ui/Card";
-import { Button } from "../shared/ui/Button";
 import { solutionsData } from "../../../data/solutions";
 
 const iconMap: Record<string, React.ElementType> = {
@@ -30,6 +32,9 @@ const iconMap: Record<string, React.ElementType> = {
   Network,
   Sparkles,
   Users,
+  Megaphone,
+  PanelsTopLeft,
+  CalendarClock,
 };
 
 export const Products = () => {
@@ -162,14 +167,13 @@ export const Products = () => {
                         <p className="text-3xl font-semibold text-white mb-8">
                           {prod.starting_price}
                         </p>
-                        <Button
-                          href={`/soluciones/${prod.slug}`}
-                          variant="primary"
-                          size="lg"
-                          fullWidth
-                        >
-                          Ver Solución
-                        </Button>
+                        {/* La tarjeta entera ya es el enlace: aquí no puede ir otro <a> (HTML inválido → error de hidratación).
+                            Mismo aspecto que <Button variant="primary" size="lg" fullWidth />, pero sin ser enlace. */}
+                        <span className="relative overflow-hidden inline-flex justify-center items-center gap-2 font-medium tracking-wide transition-all duration-300 active:scale-[0.96] px-10 py-4 text-lg rounded-full bg-white text-black hover:bg-white/90 shadow-[0_4px_24px_rgba(255,255,255,0.15)] w-full">
+                          <span className="relative z-10 flex items-center justify-center gap-2">
+                            Ver Solución
+                          </span>
+                        </span>
                       </div>
                     </div>
                   </Card>

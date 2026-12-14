@@ -19,6 +19,8 @@ export interface Solution {
   accent_color: string;
   category: string;
   gallery?: SolutionImage[];
+  // Oculta la insignia "Arquitectura Validada" del detalle (no encaja en servicios de marketing)
+  hide_architecture_badge?: boolean;
 }
 
 export interface SolutionImage {
@@ -516,5 +518,135 @@ export const solutionsData: Solution[] = [
     icon_name: "Users",
     accent_color: "#0ea5e9",
     category: "Consultoría & Estrategia",
+  },
+  {
+    slug: "plan-marketing",
+    title: "Plan de Marketing",
+    short_description:
+      "Redes sociales, Perfil de Empresa de Google y posicionamiento en buscadores y en IA. Contenido semanal.",
+    pain_point:
+      "Tener un buen servicio no basta si tus clientes no te encuentran. Unas redes sociales sin actividad, una ficha de Google incompleta y una web invisible en buscadores y asistentes de IA hacen que la competencia se quede con tus clientes.",
+    solution_description:
+      "Nos encargamos de tu presencia digital de forma continua: gestionamos tus redes sociales, optimizamos tu Perfil de Empresa de Google y trabajamos el SEO y el GEO (posicionamiento en motores de IA generativa) de tu web, con contenido nuevo cada semana.",
+    deliverables: [
+      "Gestión de redes sociales",
+      "Optimización de tu Perfil de Empresa de Google",
+      "SEO y GEO (posicionamiento en buscadores y en motores de IA)",
+      "Contenido semanal",
+    ],
+    process: [
+      {
+        title: "Diagnóstico",
+        description:
+          "Revisamos tu presencia actual en redes, Google y buscadores.",
+      },
+      {
+        title: "Plan de Contenidos",
+        description: "Definimos los canales, el tono y el calendario semanal.",
+      },
+      {
+        title: "Ejecución",
+        description:
+          "Publicamos el contenido y optimizamos tu ficha y tu web.",
+      },
+      {
+        title: "Seguimiento",
+        description: "Revisamos los resultados y ajustamos el plan.",
+      },
+    ],
+    starting_price: "700€/mes",
+    meta_title:
+      "Plan de Marketing Digital: Redes Sociales, Google, SEO y GEO | Quark Techie",
+    meta_description:
+      "Gestionamos tus redes sociales, tu Perfil de Empresa de Google y el SEO y GEO de tu web, con contenido semanal. Desde 700€/mes.",
+    icon_name: "Megaphone",
+    accent_color: "#E8D33F",
+    hide_architecture_badge: true,
+    category: "Marketing",
+  },
+  {
+    // Estado: en desarrollo (la plataforma no tiene etiqueta de estado, por eso no se muestra)
+    slug: "landing-page",
+    title: "Landing Page",
+    short_description:
+      "Una página de captación para tu servicio, publicada y lista para recibir reservas.",
+    pain_point:
+      "Sin una página propia, cada cliente interesado tiene que buscarte, escribirte y esperar respuesta. Por el camino se pierden reservas que ya estaban casi hechas.",
+    solution_description:
+      "Diseñamos y publicamos una página de captación centrada en tu servicio, con un mensaje claro y un sistema de reservas integrado para que tus clientes reserven en el momento. Si lo necesitas, por 100€/mes y sin permanencia nos ocupamos de su mantenimiento: hosting y dominio, actualizaciones y seguridad, copias de seguridad, monitorización, cambios de contenido, soporte técnico, revisión del sistema de reservas y un informe mensual de visitas y reservas.",
+    deliverables: [
+      "Diseño de la página de captación",
+      "Desarrollo y publicación",
+      "Sistema de reservas integrado",
+      "Mantenimiento opcional (100€/mes, sin permanencia)",
+    ],
+    process: [
+      {
+        title: "Briefing",
+        description: "Definimos el servicio, el público y el mensaje.",
+      },
+      {
+        title: "Diseño",
+        description: "Preparamos la estructura y el contenido de la página.",
+      },
+      {
+        title: "Desarrollo",
+        description: "Construimos la página e integramos las reservas.",
+      },
+      {
+        title: "Publicación",
+        description: "La ponemos en marcha, lista para recibir reservas.",
+      },
+    ],
+    starting_price: "400€",
+    meta_title: "Landing Page con Reservas para tu Servicio | Quark Techie",
+    meta_description:
+      "Una página de captación para tu servicio, publicada y lista para recibir reservas.",
+    icon_name: "PanelsTopLeft",
+    accent_color: "#288B88",
+    category: "Marketing",
+    hide_architecture_badge: true,
+  },
+  {
+    slug: "automatizaciones-mensajeria-reservas",
+    title: "Automatizaciones de mensajería y reservas",
+    short_description:
+      "Calendario por técnico, respuestas automáticas y recordatorios para tus clientes.",
+    pain_point:
+      "Responder mensajes a mano, cuadrar agendas y recordar citas a cada cliente consume horas cada semana y provoca olvidos, solapamientos y citas perdidas.",
+    solution_description:
+      "Automatizamos la comunicación con tus clientes y la gestión de reservas: un calendario para cada técnico, respuestas automáticas a los mensajes más habituales y recordatorios antes de cada cita.",
+    deliverables: [
+      "Calendario de reservas por técnico",
+      "Respuestas automáticas a mensajes",
+      "Recordatorios automáticos para tus clientes",
+    ],
+    process: [
+      {
+        title: "Análisis",
+        description: "Revisamos cómo gestionas hoy mensajes y citas.",
+      },
+      {
+        title: "Configuración",
+        description: "Montamos los calendarios y las respuestas automáticas.",
+      },
+      {
+        title: "Pruebas",
+        description: "Comprobamos el flujo completo antes de activarlo.",
+      },
+      {
+        title: "Puesta en marcha",
+        description: "Lo activamos y te enseñamos a gestionarlo.",
+      },
+    ],
+    starting_price: "200€",
+    meta_title:
+      "Automatización de Mensajes, Reservas y Recordatorios | Quark Techie",
+    meta_description:
+      "Calendario por técnico, respuestas automáticas y recordatorios para tus clientes. Automatiza tus reservas desde 200€.",
+    icon_name: "CalendarClock",
+    accent_color: "#E8D33F",
+    category: "Marketing",
+    hide_architecture_badge: true,
   },
 ];
